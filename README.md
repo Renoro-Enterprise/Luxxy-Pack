@@ -5,9 +5,10 @@
 The resource pack of the **Unseen Liminality** Minecraft server. Your game downloads it when you join, you don't have to install anything.
 
 - Backrooms menus, scoreboard, hotbar and tooltips
-- 29 items and 12 emotes
-- A display in the corner with your pulse, stamina, mind and injuries (Minecraft 26.3)
-- Screen effects: VHS tape, blood and a pounding picture (Minecraft 26.3)
+- 2 items and 12 emotes
+- A small heart monitor next to the hotbar (Minecraft 26.3)
+- Screen effects: blood, a pounding picture and an optional strong VHS look (Minecraft 26.3)
+- The songs of the game in THE LOBBY and tape noise everywhere else
 - Plushies, entity models and sounds
 
 <p align="center"><img src="images/hud.png" alt="Display in the corner" width="420"></p>
